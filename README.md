@@ -21,7 +21,6 @@ Dokumen ini dibuat sebagai panduan untuk tim editing agar memahami isi setiap fo
 | `02:05–02:18` | Scene 03 (Shot 15) | Layar hitam (*black screen*), suara dokter menjauh, suara denging pelan lalu hening | **3. Kecelakaan** (`flashbang.mp3` dengan *fade-out*) |
 | `02:18–02:30` | Scene 03 (Shot 16) | *Sound transition* ke Bali 1906: muncul suara angin & kicauan burung | **5. Pagi Saat Baru Reinkarnasi** (`angin.mp3`, `burung bernyanyi.mp3`) |
 | `02:30–05:00` | Scene 04 (Shot 17–27) | Pagi hari di bale terbuka tahun 1906; burung & angin, musik latar lembut mulai masuk | **5. Pagi Saat Baru Reinkarnasi** (`burung bernyanyi.mp3`, `angin.mp3`, `ayam.mp3`, `fassounds-traditional-bali-vibes-epic-gamelan-background-music-307716.mp3`) + opsional **4. Nyapu** |
-| `03:50–05:00` | Scene 04 (Shot 23–27) | Sekar sadar pakaiannya aneh, bingung dipanggil "Gung Ayu", sadar berada di tempat asing *(opsional transisi ke Ep. 2)* | **6. Saat Sadar Sudah Pindah** (`The_Bronze_Mechanism.mp3`) |
 | `05:00` | Penutup Episode 01 | *Cut to black*: suara angin terdengar sesaat, kemudian hening | **5. Pagi Saat Baru Reinkarnasi** (`angin.mp3`) |
 
 ### Episode 02 — *Keluarga yang Tidak Pernah Dimiliki*
@@ -78,7 +77,7 @@ Digunakan untuk **Episode 01 — Scene 02 (`01:37–01:55`)** hingga **Scene 03 
 | Nama File | Jenis | Durasi | Sumber | Catatan Penggunaan |
 | :--- | :--- | :--- | :--- | :--- |
 | `kecelakaan mobil.mp3` | SFX | `00:20` | ElevenLabs | Suara kendaraan, klakson, rem mendadak, dan benturan kecelakaan. |
-| `flashbang.mp3` | SFX | `00:15` | Google Gemini | Efek suara dengung telinga (*ringing/tinnitus*) setelah benturan / saat kesadaran memudar. |
+| `flashbang.mp3` | SFX | `00:15` | ElevenLabs | Efek suara dengung telinga (*ringing/tinnitus*) setelah benturan / saat kesadaran memudar. |
 
 - **Saran Editing:**
   - Tempatkan `kecelakaan mobil.mp3` di **Scene 02 Shot 09–10 (`01:37–01:47`)** agar sinkron dengan suara klakson keras, rem mendadak, dan benturan.
